@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 6 meses ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #0b0b0b;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      position: relative;
+    }
+
+    h1 {
+      position: absolute;
+      top: 20px;
+      text-align: center;
+      font-size: 2.5rem;
+      color: #ff6699;
+      text-shadow: 0 0 20px #ff3366;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff6699; }
+      to { text-shadow: 0 0 25px #ff3366; }
+    }
+
+    .message {
+      max-width: 80%;
+      text-align: center;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+      z-index: 2;
+      overflow-y: auto;
+      max-height: 80vh;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff6699;
+      font-size: 20px;
+      animation: fall 5s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Feliz 6 meses ❤️</h1>
+
+  <div class="message">
+    <p>
+      Erika, muchas gracias por llegar a mi vida. Gracias por ser esa mujer que siempre me apoya en todo, 
+      por confiar en mí incluso cuando las cosas no son fáciles, por mantener vivo nuestro amor a pesar de la distancia.  
+      Eres una mujer increíble, hermosa, fuerte y llena de luz.  
+    </p>
+    <p>
+      Cada día contigo ha sido una nueva razón para sonreír, una nueva forma de entender lo que significa amar de verdad.  
+      A tu lado aprendí que el amor no se trata de estar cerca físicamente, sino de sentirte presente en cada pensamiento, 
+      en cada palabra, en cada latido.  
+    </p>
+    <p>
+      Eres lo mejor que tengo y lo mejor que tendré.  
+      No hay un solo día en el que no piense en ti, en lo afortunado que soy por tenerte, por haberte conocido, por poder llamarte mi amor.  
+      Quiero seguir compartiendo mi vida contigo, seguir construyendo sueños, riendo juntos, creciendo juntos.  
+    </p>
+    <p>
+      Como te lo he dicho muchas veces: quiero una vida a tu lado.  
+      Quiero hacerte feliz cada momento, cada segundo, cada día que venga.  
+      Feliz aniversario, mi amor. ❤️  
+    </p>
+    <p>
+      Con todo mi corazón,  
+      <br><strong>— Santiago 💞</strong>
+    </p>
+  </div>
+
+  <script>
+    const body = document.body;
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      heart.style.animationDuration = Math.random() * 3 + 4 + "s";
+      body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+
+    setInterval(createHeart, 200);
+  </script>
+</body>
+</html>
